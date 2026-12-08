@@ -1,20 +1,10 @@
 # DJ Bank - Tela de Permissões de operação
 
-Atividade da FIAP (Análise e Desenvolvimento de Sistemas): recriar uma das telas do projeto Fintech usando HTML, CSS e Tailwind CSS.
+Atividade da FIAP: recriar uma das telas do projeto Fintech usando HTML, CSS e Tailwind CSS.
 
-O DJ Bank é uma fintech fictícia. O sistema é um backoffice onde a equipe define quais operações cada conta pode fazer (Pix In, Pix Out, TED In e TED Out). A tela escolhida foi a de **Permissões de operação**.
+O DJ Bank é a minha fintech do projeto. Inicialmente temos a tela do backoffice onde a equipe define quais operações cada conta pode fazer (Pix In, Pix Out, TED In e TED Out). A tela escolhida foi a de **Permissões de operação**.
 
 **Aluno:** Dilermando Jefferson Silva de Souza (RM576500)
-
-## Prints
-
-Desktop:
-
-![Tela no desktop](prints/desktop.png)
-
-Celular:
-
-<img src="prints/mobile.png" alt="Tela no celular" width="320">
 
 ## O que tem na tela
 
@@ -34,18 +24,10 @@ Abra o terminal dentro da pasta `dj-bank-fintech` e rode:
 ```
 npm install
 ```
-
-Esse comando baixa o que o projeto precisa para funcionar. Só precisa fazer isso na primeira vez.
-
 Depois rode:
-
 ```
 npm start
 ```
-
-Esse comando liga o projeto. Agora é só abrir **http://localhost:5500** no navegador para ver a tela.
-
-Para desligar, volte no terminal e aperte **Ctrl + C**.
 
 ## Arquivos
 
@@ -54,7 +36,6 @@ Para desligar, volte no terminal e aperte **Ctrl + C**.
 - `css/tailwind.css` - Tailwind CSS já compilado
 - `src/input.css` e `tailwind.config.js` - usados para gerar o `tailwind.css` (as cores e a fonte do DJ Bank estão no config)
 - `package.json` - lista o que o projeto precisa e o comando `npm start`
-- `prints/` - imagens usadas neste README
 
 ## Tecnologias
 
