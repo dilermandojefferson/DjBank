@@ -35,7 +35,12 @@ A tela não usa JavaScript. Os botões de liga/desliga são só visuais, feitos 
 
 Precisa ter o [Node.js](https://nodejs.org) instalado.
 
-1. Abra o terminal na pasta do projeto (no VS Code: menu **Terminal > New Terminal**).
+1. Abra o terminal dentro da pasta `dj-bank-fintech`, que é onde está o arquivo `package.json` (no VS Code: menu **Terminal > New Terminal**). Se o terminal abrir em outra pasta, entre nela com:
+
+   ```
+   cd dj-bank-fintech
+   ```
+
 2. Instale as dependências (só na primeira vez):
 
    ```
