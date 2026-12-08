@@ -109,6 +109,7 @@
   border-radius: 10px;
   font-size: 18px;
   font-weight: 700;
+  flex-shrink: 0; /* não deixa o ícone amassar no celular */
 }
 .op-in {
   background-color: var(--ok-bg);
