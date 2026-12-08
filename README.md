@@ -4,23 +4,17 @@ Atividade da FIAP: recriar uma das telas do projeto Fintech usando HTML, CSS e T
 
 O DJ Bank é a minha fintech do projeto. Inicialmente temos a tela do backoffice onde a equipe define quais operações cada conta pode fazer (Pix In, Pix Out, TED In e TED Out). A tela escolhida foi a de **Permissões de operação**.
 
-**Aluno:** Dilermando Jefferson Silva de Souza (RM576500)
-
-## O que tem na tela
-
-- Dados da conta 00123-4 (conta escrow com condição contratual pendente)
-- As quatro operações, cada uma com o selo **Permitido** (verde) ou **Bloqueado** (vermelho)
-- Histórico de alterações, que funciona como registro de auditoria
-- Layout responsivo: no celular o menu lateral vira uma barra no topo
-
-A tela não usa JavaScript. Os botões de liga/desliga são só visuais, feitos com CSS.
-
 ## Como rodar o projeto
 
 Precisa ter o [Node.js](https://nodejs.org) instalado no computador.
 
-Abra o terminal dentro da pasta `dj-bank-fintech` e rode:
+Abra o terminal, baixe o projeto e entre na pasta:
 
+```
+git clone https://github.com/dilermandojefferson/DjBank.git
+cd DjBank
+```
+Depois rode:
 ```
 npm install
 ```
