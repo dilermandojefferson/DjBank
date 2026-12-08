@@ -25,9 +25,41 @@ Celular:
 
 A tela não usa JavaScript. Os botões de liga/desliga são só visuais, feitos com CSS.
 
-## Como abrir
+## Como rodar o projeto
 
-É só abrir o arquivo `index.html` no navegador. Não precisa instalar nada nem estar conectado na internet, porque o Tailwind já está compilado no arquivo `css/tailwind.css`.
+### Opção 1: abrir direto no navegador
+
+É só dar dois cliques no arquivo `index.html`. Não precisa instalar nada nem estar conectado na internet, porque o Tailwind já está compilado no arquivo `css/tailwind.css`.
+
+### Opção 2: rodar pelo terminal
+
+Precisa ter o [Node.js](https://nodejs.org) instalado.
+
+1. Abra o terminal na pasta do projeto (no VS Code: menu **Terminal > New Terminal**).
+2. Instale as dependências (só na primeira vez):
+
+   ```
+   npm install
+   ```
+
+3. Suba o projeto:
+
+   ```
+   npm start
+   ```
+
+4. Abra no navegador o endereço **http://localhost:5500**
+5. Para parar, volte no terminal e aperte **Ctrl + C**.
+
+Dica: se no Mac a página abrir sem cores pela opção 1, é o navegador sem permissão para ler a pasta. Pela opção 2 funciona normal.
+
+### Comandos
+
+| Comando | O que faz |
+| --- | --- |
+| `npm start` | sobe a página em http://localhost:5500 |
+| `npm run dev` | recompila o `tailwind.css` sozinho enquanto o HTML é editado |
+| `npm run build` | gera a versão final do `tailwind.css` |
 
 ## Arquivos
 
@@ -35,6 +67,7 @@ A tela não usa JavaScript. Os botões de liga/desliga são só visuais, feitos 
 - `css/styles.css` - CSS próprio do DJ Bank (logo, botões, switches, etiquetas e linha do tempo)
 - `css/tailwind.css` - Tailwind CSS já compilado
 - `src/input.css` e `tailwind.config.js` - usados para gerar o `tailwind.css` (as cores e a fonte do DJ Bank estão no config)
+- `package.json` - comandos do projeto (`npm start`, `npm run build`)
 - `prints/` - imagens usadas neste README
 
 ## Tecnologias
@@ -42,12 +75,3 @@ A tela não usa JavaScript. Os botões de liga/desliga são só visuais, feitos 
 - HTML5
 - CSS3
 - Tailwind CSS 3.4
-
-## Gerar o tailwind.css de novo
-
-Só é preciso se alguma classe do HTML for alterada:
-
-```
-npm install
-npm run build
-```
