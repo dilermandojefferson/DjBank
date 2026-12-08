@@ -6,7 +6,7 @@ O DJ Bank é a minha fintech do projeto. Inicialmente temos a tela do backoffice
 
 ## Como rodar o projeto
 
-Precisa ter o [Node.js](https://nodejs.org) instalado no computador.
+Precisa ter o [Node.js](https://nodejs.org) (versão 18 ou mais nova) instalado no computador.
 
 Abra o terminal, baixe o projeto e entre na pasta:
 
@@ -18,6 +18,8 @@ Depois rode:
 ```
 npm install
 ```
+Esse comando baixa todas as dependências do projeto para a pasta `node_modules`.
+
 Depois rode:
 ```
 npm start
@@ -29,7 +31,7 @@ npm start
 - `css/styles.css` - CSS próprio do DJ Bank (logo, botões, switches, etiquetas e linha do tempo)
 - `css/tailwind.css` - Tailwind CSS já compilado
 - `src/input.css` e `tailwind.config.js` - usados para gerar o `tailwind.css` (as cores e a fonte do DJ Bank estão no config)
-- `package.json` - lista o que o projeto precisa e o comando `npm start`
+- `package.json` - lista as dependências do projeto, a versão do Node e o comando `npm start`
 
 ## Tecnologias
 
