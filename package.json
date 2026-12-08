@@ -1,0 +1,14 @@
+{
+  "name": "dj-bank-fintech",
+  "version": "1.0.0",
+  "description": "Tela de Permissões de operação do DJ Bank (atividade FIAP)",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --watch"
+  },
+  "author": "Dilermando Jefferson Silva de Souza",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
