@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ Bank · Permissões de operação</title>
+
+  <!-- Fonte Inter (opcional; cai para fonte do sistema se estiver offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (compilado localmente: funciona sem internet) -->
+  <link rel="stylesheet" href="tailwind.css" />
+  <!-- CSS próprio (identidade visual e componentes) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-slate-100 font-sans text-slate-800">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- ===================== BARRA LATERAL ===================== -->
+    <aside class="bg-navy text-white w-full lg:w-64 lg:min-h-screen flex-shrink-0">
+      <div class="flex items-center justify-between lg:block px-5 py-4">
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+          <span class="dj-logo">DJ</span>
+          <span class="text-lg font-extrabold tracking-tight">DJ <span class="font-medium text-slate-300">Bank</span></span>
+        </div>
+        <span class="hidden lg:inline-block mt-4 text-xs font-semibold tracking-widest text-slate-400">
+          <span class="inline-block px-3 py-1 rounded-md bg-navy-700">BACKOFFICE</span>
+        </span>
+      </div>
+
+      <!-- Navegação -->
+      <nav class="px-3 pb-4 lg:pb-0">
+        <p class="hidden lg:block px-3 pt-4 pb-2 text-[11px] font-semibold tracking-widest text-slate-500">OPERAÇÃO</p>
+        <ul class="flex lg:flex-col gap-1 overflow-x-auto">
+          <li><a href="#" class="nav-item">Painel operacional</a></li>
+          <li><a href="#" class="nav-item">Contas</a></li>
+          <li><a href="#" class="nav-item nav-item-active">Permissões</a></li>
+          <li><a href="#" class="nav-item">Trilha de auditoria</a></li>
+          <li>
+            <a href="#" class="nav-item justify-between">
+              Bloqueios
+              <span class="ml-2 text-xs font-bold bg-red-500 text-white rounded-full px-2 py-0.5">37</span>
+            </a>
+          </li>
+        </ul>
+        <p class="hidden lg:block px-3 pt-5 pb-2 text-[11px] font-semibold tracking-widest text-slate-500">ADMINISTRAÇÃO</p>
+        <ul class="hidden lg:block">
+          <li><a href="#" class="nav-item">Operadores</a></li>
+        </ul>
+      </nav>
+
+      <!-- Usuário logado -->
+      <div class="hidden lg:flex items-center gap-3 px-5 py-4 mt-auto border-t border-white/10">
+        <span class="w-9 h-9 rounded-full bg-brand-600 flex items-center justify-center text-sm font-bold">RS</span>
+        <div class="leading-tight">
+          <p class="text-sm font-semibold">Rafael Souza</p>
+          <p class="text-xs text-slate-400">Administrador da Conta</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===================== CONTEÚDO ===================== -->
+    <main class="flex-1 p-4 sm:p-6 lg:p-8">
+
+      <!-- Cabeçalho da página -->
+      <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-6">
+        <div>
+          <h1 class="text-2xl font-extrabold text-navy">Permissões de operação</h1>
+          <p class="text-sm text-slate-500 mt-1">Defina quais tipos de transação esta conta pode realizar.</p>
+        </div>
+        <div class="flex gap-2">
+          <a href="#" class="btn btn-ghost">Cancelar</a>
+          <a href="#" class="btn btn-primary">Salvar alterações</a>
+        </div>
+      </header>
+
+      <!-- Cartão: dados da conta -->
+      <section class="bg-white rounded-xl border border-slate-200 p-5 mb-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <span class="w-12 h-12 rounded-lg bg-blue-50 text-brand flex items-center justify-center text-xl font-bold">✓</span>
+            <div>
+              <h2 class="text-lg font-bold text-navy">Conta 00123-4 · Maria Helena Duarte</h2>
+              <p class="text-sm text-slate-500">Agência 0001 · CPF 123.456.789-00 · aberta em 12/04/2026</p>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="tag tag-escrow">Conta escrow</span>
+                <span class="tag tag-pending">Condição contratual pendente</span>
+                <span class="tag tag-active">Ativa</span>
+              </div>
+            </div>
+          </div>
+          <div class="text-left md:text-right">
+            <p class="text-[11px] font-semibold tracking-widest text-slate-400">ÚLTIMA ALTERAÇÃO</p>
+            <p class="text-sm font-semibold text-slate-700">10/10/2026 às 14:22</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dois painéis -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- Operações financeiras -->
+        <section class="lg:col-span-2 bg-white rounded-xl border border-slate-200 p-5">
+          <h3 class="text-base font-bold text-navy">Operações financeiras</h3>
+          <p class="text-sm text-slate-500 mb-4">Cada tipo de operação é verificado no momento em que a transação é solicitada.</p>
+
+          <ul class="divide-y divide-slate-100">
+            <!-- Pix In -->
+            <li class="flex items-center justify-between py-4">
+              <div class="flex items-center gap-3">
+                <span class="op-icon op-in">↓</span>
+                <div>
+                  <p class="font-semibold text-slate-800">Pix In</p>
+                  <p class="text-sm text-slate-500">Recebimento de valores via Pix</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="badge badge-on">Permitido</span>
+                <span class="switch switch-on" role="img" aria-label="Permitido"></span>
+              </div>
+            </li>
+            <!-- Pix Out -->
+            <li class="flex items-center justify-between py-4">
+              <div class="flex items-center gap-3">
+                <span class="op-icon op-out">↑</span>
+                <div>
+                  <p class="font-semibold text-slate-800">Pix Out</p>
+                  <p class="text-sm text-slate-500">Envio de valores via Pix</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="badge badge-off">Bloqueado</span>
+                <span class="switch switch-off" role="img" aria-label="Bloqueado"></span>
+              </div>
+            </li>
+            <!-- TED In -->
+            <li class="flex items-center justify-between py-4">
+              <div class="flex items-center gap-3">
+                <span class="op-icon op-in">↓</span>
+                <div>
+                  <p class="font-semibold text-slate-800">TED In</p>
+                  <p class="text-sm text-slate-500">Recebimento de valores via TED</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="badge badge-on">Permitido</span>
+                <span class="switch switch-on" role="img" aria-label="Permitido"></span>
+              </div>
+            </li>
+            <!-- TED Out -->
+            <li class="flex items-center justify-between py-4">
+              <div class="flex items-center gap-3">
+                <span class="op-icon op-out">↑</span>
+                <div>
+                  <p class="font-semibold text-slate-800">TED Out</p>
+                  <p class="text-sm text-slate-500">Envio de valores via TED</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="badge badge-off">Bloqueado</span>
+                <span class="switch switch-off" role="img" aria-label="Bloqueado"></span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="flex gap-3 mt-4 p-4 rounded-lg bg-blue-50 text-sm text-slate-600">
+            <span class="text-brand font-bold">i</span>
+            <p>Contas do tipo escrow mantêm as operações de envio bloqueadas até que a condição contratual seja cumprida. Toda tentativa de Pix Out ou TED Out será recusada e o titular receberá uma notificação informando o motivo.</p>
+          </div>
+        </section>
+
+        <!-- Histórico de alterações -->
+        <section class="bg-white rounded-xl border border-slate-200 p-5">
+          <h3 class="text-base font-bold text-navy">Histórico de alterações</h3>
+          <p class="text-sm text-slate-500 mb-4">Registro para auditoria, somente leitura.</p>
+
+          <ol class="timeline">
+            <li>
+              <p class="text-sm font-semibold text-slate-800">TED Out alterado de permitido para bloqueado</p>
+              <p class="text-xs text-slate-500">Carla Nogueira · 10/10/2026 às 14:22</p>
+            </li>
+            <li>
+              <p class="text-sm font-semibold text-slate-800">Pix Out alterado de permitido para bloqueado</p>
+              <p class="text-xs text-slate-500">Carla Nogueira · 10/10/2026 às 14:21</p>
+            </li>
+            <li>
+              <p class="text-sm font-semibold text-slate-800">TED In alterado de bloqueado para permitido</p>
+              <p class="text-xs text-slate-500">Rafael Souza · 28/08/2026 às 09:05</p>
+            </li>
+            <li>
+              <p class="text-sm font-semibold text-slate-800">Pix In alterado de bloqueado para permitido</p>
+              <p class="text-xs text-slate-500">Rafael Souza · 28/08/2026 às 09:04</p>
+            </li>
+            <li>
+              <p class="text-sm font-semibold text-slate-800">Conta criada com todas as operações bloqueadas</p>
+              <p class="text-xs text-slate-500">Sistema · 12/04/2026 às 17:40</p>
+            </li>
+          </ol>
+
+          <a href="#" class="block text-center text-sm font-semibold text-brand mt-4">Ver trilha completa desta conta</a>
+        </section>
+      </div>
+
+      <footer class="text-center text-xs text-slate-400 mt-8">
+        DJ Bank · Backoffice de permissionamento de contas · Dilermando Jefferson Silva de Souza · RM576500
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
