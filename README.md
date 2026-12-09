@@ -1,4 +1,4 @@
-# DJ Bank - Tela de Permissões de operação
+# DJ Bank - Tela de Permissões de operação (Inicialmente)
 
 Atividade da FIAP: recriar uma das telas do projeto Fintech usando HTML, CSS e Tailwind CSS.
 
